@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Divisible by 3 and 5</title>
+</head>
+<body>
+  <h3>Numbers between 1 and 50 divisible by both 3 and 5:</h3>
+  <div id="output"></div>
+
+  <script>
+    let result = "";
+
+    for (let i = 1; i <= 50; i++) {
+      if (i % 3 === 0 && i % 5 === 0) {
+        result += i + "<br>";
+      }
+    }
+
+    document.getElementById("output").innerHTML = result;
+  </script>
+</body>
+</html>

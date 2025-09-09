@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Prime Check</title>
+</head>
+<body>
+  <h3>Check if 29 is Prime:</h3>
+  <div id="output"></div>
+
+  <script>
+    let number = 29;
+    let isPrime = true;
+    let i = 2;
+
+    while (i <= Math.floor(number / 2)) {
+      if (number % i === 0) {
+        isPrime = false;
+        break;
+      }
+      i++;
+    }
+
+    if (isPrime && number > 1) {
+      document.getElementById("output").innerHTML = number + " is a prime number.";
+    } else {
+      document.getElementById("output").innerHTML = number + " is not a prime number.";
+    }
+  </script>
+</body>
+</html>
